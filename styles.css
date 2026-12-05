@@ -906,8 +906,6 @@ h1 .accent {
 /* ---------------------------------------------------------------- contact */
 .contact__panel {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--white);
@@ -965,23 +963,6 @@ h1 .accent {
   font-size: 0.9063rem;
   color: var(--ink-500);
 }
-
-/* the photo fills its half of the panel, whatever height the copy needs */
-.contact__media {
-  position: relative;
-  min-height: 20rem;
-  background: var(--mist);
-}
-
-.contact__media img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 68% 60%;
-}
-
 /* ----------------------------------------------------------------- footer */
 .site-footer {
   border-top: 1px solid var(--line);
@@ -1125,8 +1106,7 @@ h1 .accent {
   /* copy first, then the photo as a wide band */
   .hero__inner,
   .section__head,
-  .about__grid,
-  .contact__panel {
+  .about__grid {
     grid-template-columns: 1fr;
   }
 
@@ -1170,11 +1150,6 @@ h1 .accent {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .contact__media {
-    min-height: 0;
-    aspect-ratio: 16 / 9;
-  }
-
   .site-footer__main {
     grid-template-columns: 1fr 1fr;
   }
@@ -1190,7 +1165,7 @@ h1 .accent {
   }
 
   .brand img {
-    width: 164px;
+    width: 190px;
   }
 
   .hero__actions .btn {
